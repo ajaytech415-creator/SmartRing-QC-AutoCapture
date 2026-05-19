@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller build directories
+SmartRingQC/build/
+SmartRingQC/dist/
+build/
+dist/
+
+# Executables, installers, and packages
+*.exe
+*.zip
+*.pkg
+SmartRingQC/SmartRingQC_App/SmartRingQC.exe
+
+# Local data and assets generated at runtime
+SmartRingQC/captures/
+SmartRingQC/database/
+SmartRingQC/reports/
+SmartRingQC/SmartRingQC_App/captures/
+SmartRingQC/SmartRingQC_App/database/
+SmartRingQC/SmartRingQC_App/reports/
+
+# General patterns for databases and spreadsheets
+*.db
+*.xlsx
+*.xls
+*.csv
+
+# Editor/System directories
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
